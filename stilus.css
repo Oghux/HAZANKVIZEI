@@ -1,0 +1,47 @@
+body{
+    margin: 100px;
+    background-color: gainsboro;
+}
+
+img{
+    width: 100%;
+}
+
+header{
+    background-color: greenyellow;
+    border-radius: 10px;
+    text-align: center;
+    margin: auto;
+    color: white;
+}
+
+a{
+    text-decoration: none;
+    color:white
+}
+
+nav{
+    word-spacing: 5px;
+}
+
+article{
+    background-color:white;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.vizek{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    
+}
+
+
+@media screen and (max-width: 600px){
+    .vizek{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    
+}
